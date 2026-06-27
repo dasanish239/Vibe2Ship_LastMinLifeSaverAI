@@ -1,0 +1,6 @@
+{
+  "name": "Last-Minute Life Saver AI",
+  "description": "AI-powered autonomous productivity companion that proactively rescues missed deadlines with agentic triage, deliverable drafting, voice briefings, and search grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
